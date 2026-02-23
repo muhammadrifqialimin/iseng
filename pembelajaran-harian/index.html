@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jurnal Pembelajaran Harian</title>
+    <!-- Font modern dan rapi dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Aplikasi -->
+        <header class="app-header">
+            <h1>🚀 Jurnal Pembelajaran</h1>
+            <p>Catat dan pantau progres belajarmu secara konsisten setiap harinya.</p>
+        </header>
+
+        <main>
+            <!-- Form Input Pembelajaran -->
+            <section class="form-section fade-in">
+                <form id="learning-form">
+                    <div class="form-group row">
+                        <div class="input-wrapper">
+                            <label for="topic">Topik / Materi</label>
+                            <input type="text" id="topic" placeholder="Contoh: Javascript Dasar" required>
+                        </div>
+                        <div class="input-wrapper duration-input">
+                            <label for="duration">Durasi Belajar</label>
+                            <div class="input-flex">
+                                <input type="number" id="duration" placeholder="60" required min="1">
+                                <span class="unit">Menit</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="notes">Catatan & Kesimpulan</label>
+                        <textarea id="notes" placeholder="Tuliskan apa saja yang kamu pelajari hari ini..." required rows="4"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        Simpan Jurnal Belajar
+                    </button>
+                </form>
+            </section>
+
+            <!-- List Riwayat Pembelajaran -->
+            <section class="history-section fade-in delay-1">
+                <div class="section-header">
+                    <h2>Riwayat Belajar</h2>
+                    <span id="total-count" class="badge">0 Catatan</span>
+                </div>
+                
+                <div id="entries-list" class="entries-grid">
+                    <!-- Data riwayat akan di-render di sini oleh JavaScript -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
